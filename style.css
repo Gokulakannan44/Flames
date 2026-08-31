@@ -1,0 +1,105 @@
+body {
+    margin: 0;
+    height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-family: Arial, sans-serif;
+
+    background: linear-gradient(135deg, #ff758c, #ff7eb3);
+}
+
+.container {
+    width: 400px;
+    padding: 30px;
+
+    background-color: white;
+
+    border-radius: 15px;
+
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+
+    text-align: center;
+}
+
+h1 {
+    margin: 0;
+    font-size: 45px;
+    color: #ff4f81;
+}
+
+.subtitle {
+    margin-top: 5px;
+    margin-bottom: 25px;
+
+    color: gray;
+}
+
+.input-box {
+    text-align: left;
+}
+
+label {
+    display: block;
+
+    margin-top: 15px;
+    margin-bottom: 5px;
+
+    font-weight: bold;
+}
+
+input {
+    width: 100%;
+    box-sizing: border-box;
+
+    padding: 12px;
+
+    border: 1px solid #ccc;
+    border-radius: 8px;
+
+    font-size: 16px;
+
+    outline: none;
+}
+
+input:focus {
+    border-color: #ff4f81;
+}
+
+button {
+    width: 100%;
+
+    margin-top: 25px;
+    padding: 12px;
+
+    border: none;
+    border-radius: 8px;
+
+    background-color: #ff4f81;
+    color: white;
+
+    font-size: 18px;
+    font-weight: bold;
+
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #ff2f68;
+}
+
+.result {
+    margin-top: 25px;
+    padding: 15px;
+
+    background-color: #fff0f4;
+
+    border-radius: 8px;
+
+    color: #ff2f68;
+
+    font-size: 20px;
+    font-weight: bold;
+}
